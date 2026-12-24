@@ -1,0 +1,41 @@
+{
+ "updated": "2026-12-24",
+ "ayuda": "Para cambiar un horario: edita las horas, cambia 'updated' a la fecha de hoy y pulsa Commit changes. Horas sueltas: '06:30, 07:45'. Por frecuencia: '06:00-23:50/10'. lab = lunes a viernes, sab = sábados, fes = domingos y festivos. dur = minutos de trayecto.",
+ "tramos": [
+  {
+   "line": "011",
+   "mode": "guagua",
+   "from": "La Laguna",
+   "to": "Guamasa",
+   "dur": 20,
+   "lab": "06:30, 07:45, 09:15, 10:45, 12:15, 14:25, 15:15, 17:15, 18:45, 20:15",
+   "sab": "06:15, 08:05, 10:15, 12:05, 14:00, 15:50, 18:00, 19:50",
+   "fes": "06:15, 08:05, 10:15, 12:05, 14:00, 15:50, 18:00, 19:50",
+   "checked": "2026-12-24",
+   "note": "salida del intercambiador; minutos de trayecto estimados"
+  },
+  {
+   "line": "L1",
+   "mode": "tranvia",
+   "from": "La Laguna",
+   "to": "Santa Cruz",
+   "dur": 35,
+   "walk": 12,
+   "lab": "06:00-23:50/10",
+   "sab": "06:00-23:50/15",
+   "fes": "06:00-23:50/15",
+   "note": "frecuencia y paseo estimados"
+  },
+  {
+   "line": "L1",
+   "mode": "tranvia",
+   "from": "Santa Cruz",
+   "to": "La Laguna",
+   "dur": 35,
+   "lab": "06:00-23:50/10",
+   "sab": "06:00-23:50/15",
+   "fes": "06:00-23:50/15",
+   "note": "frecuencia estimada"
+  }
+ ]
+}
